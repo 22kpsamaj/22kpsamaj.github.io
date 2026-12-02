@@ -12,7 +12,6 @@ js/main.js        ← animation અને interactive ભાગ (બદલવા
 assets/           ← લોગો, સંકુલનો ફોટો
 assets/committee/ ← કમિટી મેમ્બરના ફોટા અહીં મૂકો
 assets/gallery/   ← ગેલેરીના ફોટા અહીં મૂકો
-CNAME             ← GitHub Pages માટે ડોમેન (22kpsamaj.com)
 ```
 
 ## કમિટી મેમ્બરના ફોટા ઉમેરવા
@@ -37,14 +36,23 @@ CNAME             ← GitHub Pages માટે ડોમેન (22kpsamaj.com)
 
 1. ઈવેન્ટના ફોટા `js/data.js` → `gallery` માં ઉમેરો.
 2. કમિટી બદલાય તો `committee` માં નામ, ગામ અને મોબાઈલ નંબર બદલો.
+3. **ખાસ:** `index.html` માં `?v=20261202b` જેવો નંબર ત્રણ જગ્યાએ છે (css અને બે js). કોઈ પણ ફેરફાર પછી ત્રણેયમાં નવો નંબર લખો (ઉદા. આજની તારીખ `?v=20270615`). નહીં તો લોકોના ફોનમાં જૂની ફાઈલ cache માં રહી જાય અને ફેરફાર દેખાય નહીં.
+4. નવો ફોટો મૂકો ત્યારે નવું ફાઈલ નામ રાખો (જૂના નામ પર જ બદલશો તો cache ને કારણે જૂનો ફોટો દેખાઈ શકે).
 
-## વેબસાઈટ live કરવી (GitHub Pages: સમાજનું `22kpsamaj.github.io` એકાઉન્ટ પહેલેથી છે)
+## વેબસાઈટ ક્યાં live છે
 
-1. આ ફોલ્ડરની બધી ફાઈલો `22kpsamaj` repository માં upload કરો. જૂની `index.html` ને આ નવી ફાઈલથી બદલો.
-2. Repository → Settings → Pages → Custom domain માં `22kpsamaj.com` લખો અને "Enforce HTTPS" ચાલુ કરો.
-3. ડોમેન provider (GoDaddy વગેરે)ના DNS માં આ રેકોર્ડ ઉમેરો:
-   - `A` રેકોર્ડ `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   - `CNAME` રેકોર્ડ `www` → `22kpsamaj.github.io`
+- GitHub repository: https://github.com/22kpsamaj/22kpsamaj.github.io (branch `main`). ફાઈલ બદલીને push / upload કરો એટલે 1–2 મિનિટમાં site અપડેટ થાય.
+- હાલનું સરનામું: https://22kpsamaj.github.io
+- જૂનું "22 KP Samaj Links" પેજ અલગ repository (`22kpsamaj/22kpsamaj`) માં છે, તેને અડ્યા નથી.
+
+### 22kpsamaj.com જોડતાં પહેલાં ધ્યાન રાખો
+
+22kpsamaj.com નું DNS Amazon Route 53 માં છે, અને એ જ domain પર સમાજની App (Muster Dekho) નું server ચાલે છે. App બનાવનાર સાથે નક્કી કર્યા વિના DNS બદલશો નહીં, નહીં તો App બંધ થઈ જશે. નક્કી થાય પછી:
+
+1. આ ફોલ્ડરમાં `CNAME` નામની ફાઈલ બનાવી તેમાં `22kpsamaj.com` લખો, અથવા Repository → Settings → Pages → Custom domain માં `22kpsamaj.com` લખો.
+2. DNS માં: `A` રેકોર્ડ `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` અને `CNAME` રેકોર્ડ `www` → `22kpsamaj.github.io`.
+3. MX / TXT (Zoho Mail) અને `privacy.22kpsamaj.com` ના રેકોર્ડ બદલવાના નથી.
+4. DNS ચાલુ થયા પછી Settings → Pages માં "Enforce HTTPS" ચાલુ કરો.
 
 ## કમ્પ્યુટર પર જોવા માટે
 
@@ -56,8 +64,6 @@ python3 -m http.server 8000
 
 ## ચકાસવાની બાબતો
 
-- `js/data.js` → `app.playStore` / `app.appStore`: હાલમાં "22 KP Samaj" શોધવાની લિંક છે. એપની સીધી લિંક મળે ત્યારે અહીં બદલો.
-- `contact.mapQuery`: હાલમાં "Langhnaj, Mehsana" બતાવે છે. સંકુલનું ચોક્કસ Google Maps લોકેશન મળે ત્યારે અહીં બદલો.
-- `contact.email`: ઈમેઈલ હોય તો ઉમેરો. ઉમેરશો એટલે સંપર્ક વિભાગમાં આપમેળે દેખાશે.
 - ઈતિહાસ વિભાગનું લખાણ સામાન્ય લોકમાન્યતા પર આધારિત છે. સમાજના વડીલો એક વાર વાંચીને ચકાસી લે.
 - નકશામાં ગામોનાં સ્થાન આશરે છે (આમંત્રણ પત્રિકાના નકશા પ્રમાણે). અંતર (KM) પત્રિકા મુજબ છે.
+- દાતાશ્રીઓનાં નામ અને રકમ ઈમેજમાંથી ઉતાર્યાં છે, એક વાર ચકાસી લેવાં.
