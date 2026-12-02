@@ -80,7 +80,7 @@ window.SAMAJ = {
       { role: "ખજાનચીશ્રી", name: "કિરીટભાઈ શંકરદાસ પટેલ", village: "લાંઘણજ", phone: "99254 41246", photo: "assets/committee/member-04.webp" },
       { role: "મંત્રીશ્રી", name: "કૃણાલકુમાર રામાભાઈ પટેલ", village: "પેથાપુર", phone: "99245 23723", photo: "assets/committee/member-06.webp" },
       { role: "મંત્રીશ્રી", name: "સંજયકુમાર ઘનશ્યામભાઈ પટેલ", village: "કોલવડા", phone: "99094 53933", photo: "assets/committee/member-23.webp" },
-      { role: "સહખજાનચીશ્રી", name: "અશ્વિનભાઈ કાંતિલાલ પટેલ", village: "લક્ષ્મીપુરા નંદાસણ", phone: "99251 66201", photo: "assets/committee/member-02.webp" },
+      { role: "સહખજાનચીશ્રી", name: "અશ્વિનભાઈ કાંતિલાલ પટેલ", village: "લક્ષ્મીપુરા નંદાસણ", phone: "99251 66201", photo: "assets/committee/member-25.webp" },
       { role: "સહમંત્રીશ્રી", name: "ભરતભાઈ વિઠ્ઠલદાસ પટેલ", village: "રૂપાલ", phone: "99047 96453", photo: "assets/committee/member-14.webp" },
       { role: "ઓડિટરશ્રી", name: "શંકરભાઈ વિરચંદભાઈ પટેલ", village: "ગોઝારીયા", phone: "99096 27633", photo: "assets/committee/member-21.webp" },
       { role: "કન્વીનરશ્રી, યુવા સમિતિ", name: "વિપુલકુમાર રમેશભાઈ પટેલ", village: "લીંચ", phone: "87349 09466", photo: "assets/committee/member-19.webp" },
