@@ -416,6 +416,7 @@ p { margin: 0 0 1em; }
 .donor--main { max-width: 860px; margin: 0 auto 24px; padding: 40px 30px 30px; border-width: 1.5px; border-color: rgba(241, 212, 142, 0.7); background: radial-gradient(ellipse at 50% 0%, rgba(212, 165, 74, 0.28), rgba(212, 165, 74, 0.06) 60%), rgba(255, 255, 255, 0.04); box-shadow: 0 0 0 6px rgba(212, 165, 74, 0.08), 0 30px 70px -30px rgba(0, 0, 0, 0.8); }
 .donor--main .donor__for { font-size: 17px; padding: 6px 24px; }
 .donor--main .donor__names p { font-size: clamp(18px, 2.2vw, 24px); }
+.donor--main .donor__hasta { font-size: clamp(15.5px, 1.7vw, 18px); color: rgba(255, 255, 255, 0.85); max-width: 60ch; margin-top: 4px; }
 .donor--main .donor__amt { font-size: clamp(28px, 3.6vw, 40px); }
 .donor--main .donor__amt::before, .donor--main .donor__amt::after { width: 60px; }
 .donor--main::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(110deg, transparent 40%, rgba(255, 240, 200, 0.14) 50%, transparent 60%); background-size: 250% 100%; animation: shimmer 6s linear infinite; pointer-events: none; }
