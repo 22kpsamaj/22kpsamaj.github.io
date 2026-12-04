@@ -168,21 +168,23 @@ p { margin: 0 0 1em; }
 .hero__kicker { font-family: var(--f-head); color: var(--gold-light); letter-spacing: 0.12em; font-size: 15px; margin-bottom: 10px; }
 .hero__kicker span { display: inline-block; padding: 4px 18px; border-top: 1px solid rgba(241, 212, 142, 0.4); border-bottom: 1px solid rgba(241, 212, 142, 0.4); }
 .hero__title { font-size: clamp(34px, 6.2vw, 74px); font-weight: 800; line-height: 1.25; letter-spacing: 0.01em; margin-bottom: 14px; filter: drop-shadow(0 6px 22px rgba(0, 0, 0, 0.5)); }
-/* hero title: both lines rise out of an invisible mask, then one light sweeps across the whole title */
-.hero__line { display: block; width: fit-content; max-width: 100%; margin-inline: auto; clip-path: inset(-0.45em -0.3em -0.14em -0.3em); }
+/* hero title: both lines appear as a thin gold outline, then fill up with liquid gold from the bottom, then glow softly */
+.hero__line { display: block; width: fit-content; max-width: 100%; margin-inline: auto; }
 .hero__txt {
   display: inline-block; padding: 0.26em 0.1em 0.14em; margin: -0.26em -0.1em -0.14em;
-  background-size: 300% 100%; background-position: 100% 0; -webkit-background-clip: text; background-clip: text; color: transparent;
-  transform: translateY(125%);
+  color: transparent; -webkit-text-stroke: 1.3px rgba(241, 212, 142, 0);
+  background-image: linear-gradient(180deg, rgba(241, 212, 142, 0) 0%, rgba(241, 212, 142, 0) 46%, #fff4d2 50%, var(--gold-light) 60%, var(--gold) 80%, var(--gold-dark) 100%);
+  background-size: 100% 200%; background-position: 0 0; -webkit-background-clip: text; background-clip: text;
+  letter-spacing: 0.14em; opacity: 0;
 }
-.hero__line--1 .hero__txt { background-image: linear-gradient(100deg, #fff 0%, #fff 44%, #ffe9b0 48.5%, #f1d48e 50%, #ffe9b0 51.5%, #fff 56%, #fff 100%); }
-.hero__line--2 .hero__txt { background-image: linear-gradient(100deg, var(--gold) 0%, var(--gold-light) 22%, var(--gold) 40%, var(--gold-light) 46%, #fff8e4 50%, var(--gold-light) 54%, var(--gold) 60%, var(--gold-light) 78%, var(--gold) 100%); }
-.hero.go .hero__txt { animation: lineRise 1.15s cubic-bezier(0.2, 0.8, 0.2, 1) forwards, titleSheen 7s ease-in-out 1.7s infinite; }
-.hero.go .hero__line--2 .hero__txt { animation-delay: 0.22s, 1.7s; }
-@keyframes lineRise { to { transform: none; } }
-@keyframes titleSheen { 0% { background-position: 100% 0; } 26% { background-position: 0% 0; } 100% { background-position: 0% 0; } }
+.hero.go .hero__txt { animation: outlineIn 1s var(--ease) forwards, goldFill 1.5s cubic-bezier(0.45, 0, 0.2, 1) 0.75s forwards; }
+.hero.go .hero__line--2 .hero__txt { animation-delay: 0.22s, 0.97s; }
+@keyframes outlineIn { to { opacity: 1; letter-spacing: 0.01em; -webkit-text-stroke-color: rgba(241, 212, 142, 0.95); } }
+@keyframes goldFill { to { background-position: 0 100%; -webkit-text-stroke-color: rgba(241, 212, 142, 0); } }
+.hero.go .hero__line { animation: goldGlow 4.5s ease-in-out 2.6s infinite; }
+@keyframes goldGlow { 0%, 100% { filter: drop-shadow(0 0 0 rgba(241, 212, 142, 0)); } 50% { filter: drop-shadow(0 0 16px rgba(241, 212, 142, 0.45)); } }
 .hero__title::after { content: ""; display: block; width: min(56%, 420px); height: 2px; margin: 0.2em auto 0; background: linear-gradient(90deg, transparent, var(--gold-light), transparent); transform: scaleX(0); }
-.hero.go .hero__title::after { animation: lineGrow 1s var(--ease) 1.2s forwards; }
+.hero.go .hero__title::after { animation: lineGrow 1s var(--ease) 2.1s forwards; }
 @keyframes lineGrow { to { transform: scaleX(1); } }
 @keyframes shimmer { from { background-position: 0% 0; } to { background-position: 250% 0; } }
 
@@ -798,7 +800,8 @@ p { margin: 0 0 1em; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
   .gitem { translate: none !important; clip-path: none !important; }
-  .hero__txt, .hero__title::after { transform: none !important; }
+  .hero__title::after { transform: none !important; }
+  .hero__txt { opacity: 1 !important; letter-spacing: 0.01em !important; background-position: 0 100% !important; -webkit-text-stroke-color: transparent !important; }
   .reveal, .ccard, .gitem, .hero__tag, .hero__sub, .hero__reg, .hero__btns, .hero__kicker { opacity: 1 !important; transform: none !important; filter: none !important; }
   .vmap .ray { stroke-dashoffset: 0; }
   .vmap .vnode { opacity: 1; }
