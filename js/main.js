@@ -385,7 +385,7 @@
   const renderCommittee = (key) => {
     const CM = D.committee;
     cgrid.innerHTML = key === "education"
-      ? group(CM.education) + `<h3 class="cgroup-title"><span>કારોબારી તથા સલાહકાર સભ્યો</span></h3>` + group(CM.advisors)
+      ? group(CM.education) + `<h3 class="cgroup-title"><span>સલાહકાર સભ્યો</span></h3>` + group(CM.advisors)
       : group(CM.office, true);
     $$(".ccard", cgrid).forEach((c) => cardObs.observe(c));
   };

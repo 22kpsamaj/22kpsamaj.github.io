@@ -93,18 +93,18 @@ window.SAMAJ = {
     education: [
       { role: "ચેરમેનશ્રી, શિક્ષણ સમિતિ", name: "દીપકકુમાર બળદેવભાઈ પટેલ", village: "રૂપાલ", phone: "98242 94065", photo: "assets/committee/member-11.webp" },
       { role: "વાઈસ ચેરમેનશ્રી, શિક્ષણ સમિતિ", name: "જયંતિભાઈ અંબાલાલ પટેલ", village: "અંબાસણ", phone: "94267 06311", photo: "assets/committee/member-09.webp" },
-      { role: "કન્વીનરશ્રી, શિક્ષણ સમિતિ", name: "સંજયકુમાર ઘનશ્યામભાઈ પટેલ", village: "કોલવડા", phone: "99094 53933", photo: "assets/committee/member-23.webp" },
-      { role: "કન્વીનરશ્રી, શિક્ષણ સમિતિ", name: "કૃણાલકુમાર રામાભાઈ પટેલ", village: "પેથાપુર", phone: "99245 23723", photo: "assets/committee/member-06.webp" },
     ],
-    // કારોબારી તથા સલાહકાર સભ્યો — "શિક્ષણ સમિતિ" tab માં નીચે દેખાય છે
+    // સલાહકાર સભ્યો — "શિક્ષણ સમિતિ" tab માં ચેરમેન / વાઈસ ચેરમેન નીચે દેખાય છે
     advisors: [
-      { role: "કારોબારી તથા સલાહકાર સભ્ય", name: "વિષ્ણુભાઈ સેંધાભાઈ પટેલ", village: "ગોઝારીયા", phone: "98795 00418", photo: "assets/committee/member-20.webp" },
-      { role: "કારોબારી તથા સલાહકાર સભ્ય", name: "સુરેશભાઈ પ્રહલાદભાઈ પટેલ", village: "પેથાપુર", phone: "99794 31305", photo: "assets/committee/member-24.webp" },
-      { role: "કારોબારી તથા સલાહકાર સભ્ય", name: "રાજેન્દ્રકુમાર પ્રહલાદભાઈ પટેલ", village: "નવાપુરા નંદાસણ", phone: "94270 61176", photo: "" },
-      { role: "કારોબારી તથા સલાહકાર સભ્ય", name: "વિજયભાઈ ગોકળદાસ પટેલ", village: "લક્ષ્મીપુરા નંદાસણ", phone: "98793 73058", photo: "" },
-      { role: "કારોબારી તથા સલાહકાર સભ્ય", name: "કેયૂરભાઈ કનુભાઈ પટેલ", village: "પેથાપુર", phone: "97146 13330", photo: "assets/committee/member-07.webp" },
-      { role: "કારોબારી તથા સલાહકાર સભ્ય", name: "ભાવેશકુમાર પશાભાઈ પટેલ", village: "ગોઝારીયા", phone: "98989 35268", photo: "" },
-      { role: "કારોબારી તથા સલાહકાર સભ્ય", name: "શૈલેષભાઈ સોમાભાઈ પટેલ", village: "ગોઝારીયા", phone: "90999 22324", photo: "assets/committee/member-22.webp" },
+      { role: "સલાહકાર સભ્ય", name: "સંજયકુમાર ઘનશ્યામભાઈ પટેલ", village: "કોલવડા", phone: "99094 53933", photo: "assets/committee/member-23.webp" },
+      { role: "સલાહકાર સભ્ય", name: "કૃણાલકુમાર રામાભાઈ પટેલ", village: "પેથાપુર", phone: "99245 23723", photo: "assets/committee/member-06.webp" },
+      { role: "સલાહકાર સભ્ય", name: "વિષ્ણુભાઈ સેંધાભાઈ પટેલ", village: "ગોઝારીયા", phone: "98795 00418", photo: "assets/committee/member-20.webp" },
+      { role: "સલાહકાર સભ્ય", name: "સુરેશભાઈ પ્રહલાદભાઈ પટેલ", village: "પેથાપુર", phone: "99794 31305", photo: "assets/committee/member-24.webp" },
+      { role: "સલાહકાર સભ્ય", name: "રાજેન્દ્રકુમાર પ્રહલાદભાઈ પટેલ", village: "નવાપુરા નંદાસણ", phone: "94270 61176", photo: "" },
+      { role: "સલાહકાર સભ્ય", name: "વિજયભાઈ ગોકળદાસ પટેલ", village: "લક્ષ્મીપુરા નંદાસણ", phone: "98793 73058", photo: "" },
+      { role: "સલાહકાર સભ્ય", name: "કેયૂરભાઈ કનુભાઈ પટેલ", village: "પેથાપુર", phone: "97146 13330", photo: "assets/committee/member-07.webp" },
+      { role: "સલાહકાર સભ્ય", name: "ભાવેશકુમાર પશાભાઈ પટેલ", village: "ગોઝારીયા", phone: "98989 35268", photo: "" },
+      { role: "સલાહકાર સભ્ય", name: "શૈલેષભાઈ સોમાભાઈ પટેલ", village: "ગોઝારીયા", phone: "90999 22324", photo: "assets/committee/member-22.webp" },
     ],
   },
 
