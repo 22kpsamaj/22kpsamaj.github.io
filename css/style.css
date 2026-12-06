@@ -409,6 +409,10 @@ p { margin: 0 0 1em; }
 .donor__for { display: inline-block; padding: 4px 18px; border-radius: 999px; background: linear-gradient(135deg, var(--gold-light), var(--gold)); color: var(--maroon-900); font-family: var(--f-head); font-weight: 700; font-size: 14.5px; line-height: 1.5; box-shadow: 0 8px 18px -10px rgba(212, 165, 74, 0.9); }
 .donor__names p { margin: 0; font-family: var(--f-head); font-weight: 700; font-size: 17px; color: #fff; line-height: 1.5; }
 .donor__hasta { margin: 0; font-size: 14.5px; line-height: 1.55; color: rgba(255, 255, 255, 0.72); max-width: 46ch; }
+.donor__groups { display: flex; flex-direction: column; align-items: center; gap: 14px; width: 100%; }
+.donor__group { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.donor__group + .donor__group { position: relative; padding-top: 14px; }
+.donor__group + .donor__group::before { content: ""; position: absolute; top: 0; left: 50%; width: 60px; height: 1px; transform: translateX(-50%); background: linear-gradient(90deg, transparent, rgba(241, 212, 142, 0.6), transparent); }
 .donor__amt { margin: auto 0 0; padding-top: 8px; font-family: var(--f-head); font-weight: 800; font-size: 22px; color: var(--gold-light); letter-spacing: 0.02em; display: flex; align-items: center; gap: 10px; }
 .donor__amt::before, .donor__amt::after { content: ""; width: 28px; height: 1.5px; background: linear-gradient(90deg, transparent, var(--gold)); }
 .donor__amt::after { transform: scaleX(-1); }

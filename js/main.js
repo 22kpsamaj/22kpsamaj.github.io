@@ -224,8 +224,10 @@
     const donorCard = (d, cls = "") => `
       <article class="donor ${cls} reveal">
         <span class="donor__for">${esc(d.for)}</span>
-        <div class="donor__names">${d.names.map((n) => `<p>${esc(n)}</p>`).join("")}</div>
-        ${d.hasta ? `<p class="donor__hasta">${esc(d.hasta)}</p>` : ""}
+        ${d.groups
+          ? `<div class="donor__groups">${d.groups.map((g) => `<div class="donor__group"><div class="donor__names"><p>${esc(g.name)}</p></div>${g.hasta ? `<p class="donor__hasta">${esc(g.hasta)}</p>` : ""}</div>`).join("")}</div>`
+          : `<div class="donor__names">${d.names.map((n) => `<p>${esc(n)}</p>`).join("")}</div>
+        ${d.hasta ? `<p class="donor__hasta">${esc(d.hasta)}</p>` : ""}`}
         <p class="donor__amt"><span>રૂ.</span> ${esc(d.amount)}/-</p>
       </article>`;
     $("#donorMain").innerHTML = donorCard(D.donors.main, "donor--main");
